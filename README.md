@@ -30,13 +30,13 @@ https://www.agensi.io/skills/hacker-news-top-stories
 From the repository root:
 
 ```bash
-py -3 hacker-news-top-stories/scripts/run.py --limit 5
+py -3 scripts/run.py --limit 5
 ```
 
 On systems using Python directly:
 
 ```bash
-python3 hacker-news-top-stories/scripts/run.py --limit 5
+python3 scripts/run.py --limit 5
 ```
 
 The script prints JSON to standard output and sends errors to standard error.
