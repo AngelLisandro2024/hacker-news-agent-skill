@@ -5,6 +5,9 @@ An AI agent skill that retrieves the latest popular stories from Hacker News usi
 **Available on Agensi:**  
 https://www.agensi.io/skills/hacker-news-top-stories
 
+<img width="1280" height="658" alt="Captura de pantalla (1573)" src="https://github.com/user-attachments/assets/c3374ee5-b7bd-4d60-b708-c6c2fe9c157d" />
+
+
 ## Features
 
 - Retrieves current Hacker News top stories.
